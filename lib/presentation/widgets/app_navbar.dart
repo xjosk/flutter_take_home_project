@@ -41,6 +41,7 @@ class _AppNavbarState extends State<AppNavbar> {
     required String name,
     int? index,
   }) {
+    final selected = widget.tabsRouter.activeIndex == index;
     return Expanded(
       child: Material(
         color: Colors.transparent,
@@ -55,7 +56,19 @@ class _AppNavbarState extends State<AppNavbar> {
           child: Column(
             spacing: 4,
             mainAxisAlignment: MainAxisAlignment.center,
-            children: [Icon(icon, size: 20), Text(name)],
+            children: [
+              Icon(
+                icon,
+                size: 20,
+                color: selected ? AppColors.primary : Colors.black,
+              ),
+              Text(
+                name,
+                style: context.textTheme.bodyMedium?.copyWith(
+                  color: selected ? AppColors.primary : Colors.black,
+                ),
+              ),
+            ],
           ),
         ),
       ),
