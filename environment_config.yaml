@@ -1,0 +1,14 @@
+environment_config:
+  path: environment_config.dart
+  dotenv_path: .env
+  class: EnvironmentConfig
+  fields:
+    environment:
+      default: 'development'
+      env_var: 'APP_ENVIRONMENT'
+    api_url:
+      default: ''
+      env_var: 'API_URL'
+    pokemon_url:
+      default: ''
+      env_var: 'POKEMON_URL'

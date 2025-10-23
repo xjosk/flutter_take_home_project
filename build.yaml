@@ -1,0 +1,21 @@
+targets:
+  $default:
+    builders:
+      built_value_generator:built_value:
+        generate_for:
+          - lib/infraestructure/models/*.dart
+          - lib/core/utils/enums/*.dart
+      injectable_generator:injectable_builder:
+        generate_for:
+          - lib/core/injection_config.dart
+          - lib/**/**_service_impl.dart
+          - lib/**/**_repository_impl.dart
+          - lib/**/**_facade_impl.dart
+          - lib/**/http_client.dart
+      freezed:
+        enabled: true
+        generate_for:
+          - lib/**/*_bloc.dart
+      auto_route_generator:autoRouteGenerator:
+        generate_for:
+          - lib/presentation/routes.dart

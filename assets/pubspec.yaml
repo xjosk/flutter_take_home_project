@@ -1,0 +1,29 @@
+name: assets
+description: >
+  Holds the assets for the app. The assets are included in a
+  separate package.
+
+version: 0.0.0
+publish_to: none
+
+environment:
+  sdk: ">=3.1.0 <4.0.0"
+
+flutter:
+  assets:
+    - graphics/
+    - graphics/images/
+    - graphics/svgs/
+
+dev_dependencies:
+  build_runner:
+  flutter_gen_runner:
+
+flutter_gen:
+  assets:
+    outputs:
+      package_parameter_enabled: true
+  output: ../lib/core/utils/gen
+  line_length: 80
+  integrations:
+    flutter_svg: true
